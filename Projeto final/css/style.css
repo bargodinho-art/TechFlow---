@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+header{
+    background-image:url("../imagens/fundo preto.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    min-height:100vh;
+}
+
+.hero{
+display:flex;
+flex-direction:column;
+
+align-items:center;
+text-align:center;
+
+padding:100px 50px;
+gap:40px;
+}
+
+.texto{
+flex:1;
+}
+
+.hero-image{
+flex:1;
+}
+
+img{
+width:100%;
+border-radius:10px;
+}
+
+h1{
+    font-size:70px;
+
+    max-width:861px;
+
+    color:white;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+}
+
+p{
+    max-width:606px;
+
+    color:#d9d9d9;
+
+    font-size:22px;
+
+    line-height:1.6;
+
+    margin-bottom:30px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+
+.texto a{ 
+    text-decoration:none;
+    background:#E58411;
+
+    color:white;
+
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:30px 50px;
+}
+
+.nav-links{
+    display:flex;
+    gap:40px;
+
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+}
+
+.logo{
+    color:white;
+}
+
+.cart img{
+    width:30px;
+}
+
+@media(max-width:768px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .hero-image img{
+        width:100%;
+    }
+
+}
