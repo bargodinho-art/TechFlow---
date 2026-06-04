@@ -4,125 +4,287 @@
     box-sizing:border-box;
 }
 
+html,
+body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    background:black;
+}
+
+/* HEADER */
+
 header{
+    position:relative;
+    width:100vw;
+    height:100vh;
+
     background-image:url("../imagens/fundo preto.jpg");
-
-    background-size:cover;
-    background-position:center;
     background-repeat:no-repeat;
-
-    min-height:100vh;
+    background-position:center bottom;
+    background-size:100% 100%;
 }
 
-.hero{
-display:flex;
-flex-direction:column;
-
-align-items:center;
-text-align:center;
-
-padding:100px 50px;
-gap:40px;
-}
-
-.texto{
-flex:1;
-}
-
-.hero-image{
-flex:1;
-}
-
-img{
-width:100%;
-border-radius:10px;
-}
-
-h1{
-    font-size:70px;
-
-    max-width:861px;
-
-    color:white;
-
-    line-height:1.2;
-
-    margin-bottom:20px;
-}
-
-p{
-    max-width:606px;
-
-    color:#d9d9d9;
-
-    font-size:22px;
-
-    line-height:1.6;
-
-    margin-bottom:30px;
-}
-
-.nav-links a{
-    text-decoration:none;
-    color:white;
-
-.texto a{ 
-    text-decoration:none;
-    background:#E58411;
-
-    color:white;
-
-    padding:10px 20px;
-    border-radius:5px;
-}
+/* MENU */
 
 nav{
     display:flex;
     justify-content:space-between;
     align-items:center;
+    padding:25px 55px;
+}
 
-    padding:30px 50px;
+.logo h2{
+    color:white;
+    font-size:22px;
 }
 
 .nav-links{
     display:flex;
-    gap:40px;
-
+    gap:35px;
     list-style:none;
 }
 
 .nav-links a{
     color:white;
     text-decoration:none;
-}
-
-.logo{
-    color:white;
+    font-size:14px;
 }
 
 .cart img{
-    width:30px;
+    width:20px;
 }
 
-@media(max-width:768px){
+/* HERO */
 
-    .hero{
-        flex-direction:column;
-        text-align:center;
+.hero{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.texto{
+    max-width:700px;
+}
+
+/* TÍTULO */
+
+h1{
+    color:white;
+    font-size:48px;
+    line-height:1.1;
+    margin-top:25px;
+    margin-bottom:15px;
+}
+
+/* TEXTO */
+
+p{
+    color:#d9d9d9;
+    font-size:14px;
+    line-height:1.5;
+    max-width:550px;
+    margin:0 auto 20px;
+}
+
+/* PESQUISA */
+
+.search-box{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.search-box input{
+    width:340px;
+    padding:12px 20px;
+    border:none;
+    border-radius:30px;
+    font-size:15px;
+}
+
+.search-box button{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#E58411;
+    margin-left:-45px;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.search-box button img{
+    width:16px;
+    height:16px;
+}
+
+/* SOFÁ */
+
+.hero-image{
+    display:flex;
+    justify-content:center;
+    margin-top:25px;
+}
+
+.hero-image img{
+    width:520px;
+    height:auto;
+}
+
+/* OTOMANA */
+
+.otomana{
+    position:absolute;
+    width:160px;
+    left:60%;
+    bottom:15px;
+    z-index:30;
+}
+
+/* MESA DE CENTRO */
+
+.mesa-centro{
+    position:absolute;
+    width:350px;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-40px;
+
+    border:4px solid red;
+}
+
+/* ALMOFADA ESQUERDA */
+
+.almofada-esq{
+    position:absolute;
+    width:115px;
+    left:calc(50% - 190px);
+    bottom:185px;
+    z-index:35;
+}
+
+/* ALMOFADA DIREITA */
+
+.almofada-dir{
+    position:absolute;
+    width:115px;
+    left:calc(50% + 75px);
+    bottom:185px;
+    z-index:35;
+}
+
+/* TABLET */
+
+@media (max-width:1024px){
+
+    nav{
+        padding:20px 40px;
+    }
+
+    h1{
+        font-size:40px;
+    }
+
+    p{
+        font-size:13px;
+    }
+
+    .hero-image img{
+        width:430px;
+    }
+
+    .otomana{
+        width:120px;
+        left: 58px;
+        bottom:30px;
+    }
+
+    .mesa-centro{
+        width:220px;
+        bottom:70px;
+    }
+
+    .almofada-esq{
+        width:90px;
+        left:calc(50% - 150px);
+        bottom:155px;
+    }
+
+    .almofada-dir{
+        width:90px;
+        left:calc(50% + 60px);
+        bottom:155px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width:768px){
+
+    body{
+        overflow-y:auto;
+    }
+
+    header{
+        min-height:100vh;
+        height:auto;
     }
 
     nav{
         flex-direction:column;
-        gap:20px;
+        gap:15px;
+        padding:20px;
     }
 
     .nav-links{
         flex-direction:column;
-        gap:15px;
+        gap:10px;
+    }
+
+    h1{
+        font-size:30px;
+    }
+
+    p{
+        font-size:13px;
+    }
+
+    .search-box input{
+        width:240px;
+    }
+
+    .hero-image{
+        margin-top:30px;
     }
 
     .hero-image img{
-        width:100%;
+        width:90%;
     }
 
+    .otomana{
+        width:90px;
+        left:62%;
+        bottom:90px;
+    }
+
+    .mesa-centro{
+        width:180px;
+        bottom:120px;
+    }
+
+    .almofada-esq{
+        width:80px;
+        left:28%;
+        bottom:210px;
+    }
+
+    .almofada-dir{
+        width:80px;
+        left:58%;
+        bottom:210px;
+    }
 }
