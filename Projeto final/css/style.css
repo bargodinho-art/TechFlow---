@@ -7,25 +7,24 @@
 html,
 body{
     width:100%;
-    height:100%;
-    overflow:hidden;
+    min-height:100%;
+    overflow-x:hidden;
     background:black;
 }
 
-/* HEADER */
+
 
 header{
     position:relative;
     width:100vw;
     height:100vh;
-
     background-image:url("../imagens/fundo preto.jpg");
     background-repeat:no-repeat;
     background-position:center bottom;
     background-size:100% 100%;
 }
 
-/* MENU */
+
 
 nav{
     display:flex;
@@ -39,24 +38,19 @@ nav{
     font-size:22px;
 }
 
-.nav-links{
+    nav-links{
     display:flex;
     gap:35px;
     list-style:none;
 }
-
 .nav-links a{
     color:white;
     text-decoration:none;
     font-size:14px;
 }
-
 .cart img{
     width:20px;
 }
-
-/* HERO */
-
 .hero{
     display:flex;
     flex-direction:column;
@@ -67,9 +61,6 @@ nav{
 .texto{
     max-width:700px;
 }
-
-/* TÍTULO */
-
 h1{
     color:white;
     font-size:48px;
@@ -77,8 +68,6 @@ h1{
     margin-top:25px;
     margin-bottom:15px;
 }
-
-/* TEXTO */
 
 p{
     color:#d9d9d9;
@@ -88,7 +77,6 @@ p{
     margin:0 auto 20px;
 }
 
-/* PESQUISA */
 
 .search-box{
     display:flex;
@@ -121,9 +109,6 @@ p{
     width:16px;
     height:16px;
 }
-
-/* SOFÁ */
-
 .hero-image{
     display:flex;
     justify-content:center;
@@ -131,12 +116,18 @@ p{
 }
 
 .hero-image img{
-    width:520px;
+    width:530px;
     height:auto;
 }
 
-/* OTOMANA */
-
+.mesa-centro{
+    position:absolute;
+    width:355px;
+    left:50%;
+    transform:translateX(-50%);
+    bottom:-40px;
+    z-index:20;
+}
 .otomana{
     position:absolute;
     width:160px;
@@ -145,39 +136,94 @@ p{
     z-index:30;
 }
 
-/* MESA DE CENTRO */
-
-.mesa-centro{
-    position:absolute;
-    width:350px;
-    left:50%;
-    transform:translateX(-50%);
-    bottom:-40px;
-
-    border:4px solid red;
-}
-
-/* ALMOFADA ESQUERDA */
-
 .almofada-esq{
     position:absolute;
     width:115px;
-    left:calc(50% - 190px);
-    bottom:185px;
+    left:calc(50% - 155px);
+    bottom:180px;
     z-index:35;
 }
-
-/* ALMOFADA DIREITA */
 
 .almofada-dir{
     position:absolute;
     width:115px;
-    left:calc(50% + 75px);
-    bottom:185px;
+    left:calc(50% + 40px);
+    bottom:180px;
     z-index:35;
 }
 
-/* TABLET */
+.livros{
+    position:absolute;
+    width:95px;
+    left:48%;
+    bottom:102px;
+    z-index:29;
+}
+
+.escultura{
+    position:absolute;
+    width:50px;
+    left:51%;
+    bottom:150px;
+    z-index:29;
+}
+
+.jarras{
+    position:absolute;
+    width:110px;
+    left:42%;
+    bottom:110px;
+    z-index:29;
+}
+
+.mesa-lateral-frente{
+    position:absolute;
+    width:117px;
+    left:28%;
+    bottom:58px;
+    z-index:18;
+    filter:drop-shadow(0px 8px 8px rgba(0,0,0,0.4));
+}
+
+.bonsai{
+    position:absolute;
+    width:45px;
+    left:31%;
+    bottom:138px;
+    z-index:22;
+}
+
+.mesa-lateral-tras{
+    position:absolute;
+    width:90px;
+    left:32%;
+    bottom:78px;
+    z-index:7;
+    filter:drop-shadow(0px 8px 8px rgba(0,0,0,0.4));
+}
+
+.candeeiro{
+    position:absolute;
+    width:130px;
+    left:31%;
+    bottom:135px;
+    z-index:21;
+}
+.planta-grande{
+    position:absolute;
+    width:380px;
+    right:17%;
+    bottom:5px;
+    z-index:18;
+}
+
+.manta{
+    position:absolute;
+    width:130px;
+    left:61%;
+    bottom:70px;
+    z-index:30;
+}
 
 @media (max-width:1024px){
 
@@ -197,32 +243,82 @@ p{
         width:430px;
     }
 
-    .otomana{
-        width:120px;
-        left: 58px;
-        bottom:30px;
+    .mesa-centro{
+        width:260px;
+        bottom:50px;
     }
 
-    .mesa-centro{
-        width:220px;
-        bottom:70px;
+    .otomana{
+        width:120px;
+        bottom:30px;
     }
 
     .almofada-esq{
         width:90px;
-        left:calc(50% - 150px);
-        bottom:155px;
+        left:calc(50% - 130px);
+        bottom:150px;
     }
 
     .almofada-dir{
         width:90px;
-        left:calc(50% + 60px);
-        bottom:155px;
+        left:calc(50% + 40px);
+        bottom:150px;
+    }
+
+    .mesa-lateral-frente{
+        width:95px;
+        left:24%;
+        bottom:65px;
+    }
+
+    .bonsai{
+        width:38px;
+        left:28%;
+        bottom:130px;
+    }
+
+    .mesa-lateral-tras{
+        width:75px;
+        left:28%;
+        bottom:85px;
+    }
+
+    .candeeiro{
+        width:105px;
+        left:27%;
+        bottom:135px;
+    }
+
+    .planta-grande{
+        width:260px;
+        right:8%;
+        bottom:10px;
+    }
+
+    .livros{
+        width:75px;
+        left:47%;
+        bottom:110px;
+    }
+
+    .escultura{
+        width:40px;
+        left:51%;
+        bottom:145px;
+    }
+
+    .jarras{
+        width:85px;
+        left:40%;
+        bottom:115px;
+    }
+
+    .manta{
+        width:100px;
+        left:60%;
+        bottom:70px;
     }
 }
-
-/* MOBILE */
-
 @media (max-width:768px){
 
     body{
@@ -257,12 +353,13 @@ p{
         width:240px;
     }
 
-    .hero-image{
-        margin-top:30px;
-    }
-
     .hero-image img{
         width:90%;
+    }
+
+    .mesa-centro{
+        width:180px;
+        bottom:120px;
     }
 
     .otomana{
@@ -271,20 +368,69 @@ p{
         bottom:90px;
     }
 
-    .mesa-centro{
-        width:180px;
-        bottom:120px;
-    }
-
     .almofada-esq{
         width:80px;
-        left:28%;
-        bottom:210px;
+        left:30%;
+        bottom:200px;
     }
 
     .almofada-dir{
         width:80px;
         left:58%;
-        bottom:210px;
+        bottom:200px;
+    }
+
+    .mesa-lateral-frente{
+        width:75px;
+        left:15%;
+        bottom:140px;
+    }
+
+    .bonsai{
+        width:28px;
+        left:20%;
+        bottom:195px;
+    }
+
+    .mesa-lateral-tras{
+        width:60px;
+        left:18%;
+        bottom:150px;
+    }
+
+    .candeeiro{
+        width:80px;
+        left:16%;
+        bottom:195px;
+    }
+
+    .planta-grande{
+        width:180px;
+        right:-10px;
+        bottom:20px;
+    }
+
+    .livros{
+        width:55px;
+        left:46%;
+        bottom:160px;
+    }
+
+    .escultura{
+        width:28px;
+        left:52%;
+        bottom:190px;
+    }
+
+    .jarras{
+        width:60px;
+        left:35%;
+        bottom:155px;
+    }
+
+    .manta{
+        width:80px;
+        left:59%;
+        bottom:120px;
     }
 }
